@@ -1,0 +1,79 @@
+.page-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.page-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  font-weight: 700;
+  color: #2c1810;
+  margin-bottom: 30px;
+  text-align: center;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  border-bottom: 3px solid #8b4513;
+  padding-bottom: 15px;
+  flex-shrink: 0;
+}
+
+.content-wrapper {
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+  padding-bottom: 80px;
+}
+
+.skills-container {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.skill-category {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.category-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #3d1f07;
+  margin: 0;
+  border-left: 4px solid #8b4513;
+  padding-left: 15px;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill-badge {
+  display: inline-block;
+  padding: 8px 18px;
+  background: linear-gradient(145deg, #f5f0e8 0%, #e8ddd4 100%);
+  border: 2px solid #8b4513;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #3d1f07;
+  box-shadow: 
+    0 2px 8px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  transition: all 0.3s ease;
+  font-family: 'Crimson Text', serif;
+}
+
+.skill-badge:hover {
+  transform: translateY(-2px);
+  box-shadow: 
+    0 4px 12px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  background: linear-gradient(145deg, #f9f6f0 0%, #f0e8dc 100%);
+}

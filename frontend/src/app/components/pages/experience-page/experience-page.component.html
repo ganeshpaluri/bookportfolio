@@ -1,0 +1,17 @@
+<div class="page-content">
+  <h1 class="page-title">Experience</h1>
+  <div class="content-wrapper">
+    <div class="experiences-list">
+      <div class="experience-item" *ngFor="let exp of experiences">
+        <div class="experience-header">
+          <h2 class="experience-title">{{ exp.title }}</h2>
+          <span class="experience-period">{{ exp.period }}</span>
+        </div>
+        <h3 class="experience-company">{{ exp.company }}</h3>
+        <p class="experience-description">{{ exp.description }}</p>
+        <div class="experience-divider"></div>
+      </div>
+    </div>
+  </div>
+</div>
+

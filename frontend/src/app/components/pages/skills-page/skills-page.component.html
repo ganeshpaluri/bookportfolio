@@ -1,0 +1,16 @@
+<div class="page-content">
+  <h1 class="page-title">Skills</h1>
+  <div class="content-wrapper">
+    <div class="skills-container">
+      <div class="skill-category" *ngFor="let category of skillCategories">
+        <h2 class="category-title">{{ category.category }}</h2>
+        <div class="skills-grid">
+          <span class="skill-badge" *ngFor="let skill of category.skills">
+            {{ skill }}
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+

@@ -1,0 +1,91 @@
+.page-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.page-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  font-weight: 700;
+  color: #2c1810;
+  margin-bottom: 30px;
+  text-align: center;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  border-bottom: 3px solid #8b4513;
+  padding-bottom: 15px;
+  flex-shrink: 0;
+}
+
+.content-wrapper {
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+  padding-bottom: 80px;
+}
+
+.experiences-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.experience-item {
+  position: relative;
+  padding-bottom: 25px;
+}
+
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+  gap: 20px;
+}
+
+.experience-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #3d1f07;
+  margin: 0;
+  flex: 1;
+}
+
+.experience-period {
+  font-size: 15px;
+  font-style: italic;
+  color: #8b4513;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.experience-company {
+  font-family: 'Crimson Text', serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #654321;
+  margin: 0 0 10px 0;
+  font-style: italic;
+}
+
+.experience-description {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #2c1810;
+  text-align: justify;
+  margin: 0;
+  text-indent: 18px;
+}
+
+.experience-divider {
+  margin-top: 20px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(139, 69, 19, 0.3), transparent);
+}
+
+.experience-item:last-child .experience-divider {
+  display: none;
+}

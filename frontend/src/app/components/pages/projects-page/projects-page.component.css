@@ -1,0 +1,83 @@
+.page-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.page-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  font-weight: 700;
+  color: #2c1810;
+  margin-bottom: 30px;
+  text-align: center;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  border-bottom: 3px solid #8b4513;
+  padding-bottom: 15px;
+  flex-shrink: 0;
+}
+
+.content-wrapper {
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+  padding-bottom: 80px;
+}
+
+.projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.project-item {
+  position: relative;
+  padding-bottom: 25px;
+}
+
+.project-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #3d1f07;
+  margin: 0 0 12px 0;
+}
+
+.project-description {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #2c1810;
+  text-align: justify;
+  margin: 0 0 15px 0;
+  text-indent: 18px;
+}
+
+.project-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tech-tag {
+  display: inline-block;
+  padding: 5px 12px;
+  background: rgba(139, 69, 19, 0.15);
+  border: 1px solid rgba(139, 69, 19, 0.4);
+  border-radius: 15px;
+  font-size: 13px;
+  color: #654321;
+  font-weight: 600;
+  font-family: 'Crimson Text', serif;
+}
+
+.project-divider {
+  margin-top: 20px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(139, 69, 19, 0.3), transparent);
+}
+
+.project-item:last-child .project-divider {
+  display: none;
+}

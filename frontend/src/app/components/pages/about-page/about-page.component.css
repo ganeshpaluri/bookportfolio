@@ -1,0 +1,61 @@
+.page-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.page-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  font-weight: 700;
+  color: #2c1810;
+  margin-bottom: 30px;
+  text-align: center;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  border-bottom: 3px solid #8b4513;
+  padding-bottom: 15px;
+  flex-shrink: 0;
+}
+
+.content-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  min-height: 0;
+  overflow-y: auto;
+  padding-bottom: 80px;
+}
+
+.intro-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.intro-text {
+  font-size: 20px;
+  line-height: 1.7;
+  color: #3d1f07;
+  font-style: italic;
+  text-align: justify;
+  text-indent: 25px;
+}
+
+.body-text {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #2c1810;
+  text-align: justify;
+  text-indent: 20px;
+}
+
+.decorative-element {
+  margin-top: auto;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #8b4513, transparent);
+  opacity: 0.3;
+  flex-shrink: 0;
+}

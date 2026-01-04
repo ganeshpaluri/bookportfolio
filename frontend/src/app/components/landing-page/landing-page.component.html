@@ -1,0 +1,18 @@
+<div class="landing-container">
+  <app-book *ngIf="isBookOpen" (closeBook)="closeBook()"></app-book>
+  <div class="closed-book-container" *ngIf="!isBookOpen">
+    <div class="closed-book">
+      <div class="book-cover-front">
+        <div class="book-title">My World</div>
+        <div class="book-subtitle">A Journey Through My Portfolio</div>
+      </div>
+      <div class="book-spine"></div>
+      <div class="book-cover-back"></div>
+      <div class="book-shadow"></div>
+    </div>
+    <button class="enter-button" (click)="openBook()">
+      <span>Enter My World</span>
+    </button>
+  </div>
+</div>
+

@@ -1,0 +1,144 @@
+<div class="book-wrapper" #bookContainer>
+  <div class="book-container">
+    <div class="book-cover-left"></div>
+    <div class="pages-container" #pagesContainer>
+      <!-- Page 1: About Me (right side only) -->
+      <div class="page-spread" [class.active]="currentPage === 0">
+        <div class="page-left blank">
+          <div class="page-control-left">
+            <button class="nav-button prev" (click)="flipPage('prev')" [disabled]="currentPage === 0">
+              <span class="arrow-icon">‹</span>
+              <span>Previous</span>
+            </button>
+          </div>
+        </div>
+        <div class="page-right">
+          <app-about-page></app-about-page>
+          <div class="page-control-right">
+            <div class="page-number-indicator">{{ currentPage + 1 }} / {{ totalPages }}</div>
+            <button class="nav-button next" (click)="flipPage('next')" [disabled]="currentPage === totalPages - 1">
+              <span>Next</span>
+              <span class="arrow-icon">›</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Page 2: Experience (right side only) -->
+      <div class="page-spread" [class.active]="currentPage === 1">
+        <div class="page-left blank">
+          <div class="page-control-left">
+            <button class="nav-button prev" (click)="flipPage('prev')" [disabled]="currentPage === 0">
+              <span class="arrow-icon">‹</span>
+              <span>Previous</span>
+            </button>
+          </div>
+        </div>
+        <div class="page-right">
+          <app-experience-page></app-experience-page>
+          <div class="page-control-right">
+            <div class="page-number-indicator">{{ currentPage + 1 }} / {{ totalPages }}</div>
+            <button class="nav-button next" (click)="flipPage('next')" [disabled]="currentPage === totalPages - 1">
+              <span>Next</span>
+              <span class="arrow-icon">›</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Page 3: Skills (right side only) -->
+      <div class="page-spread" [class.active]="currentPage === 2">
+        <div class="page-left blank">
+          <div class="page-control-left">
+            <button class="nav-button prev" (click)="flipPage('prev')" [disabled]="currentPage === 0">
+              <span class="arrow-icon">‹</span>
+              <span>Previous</span>
+            </button>
+          </div>
+        </div>
+        <div class="page-right">
+          <app-skills-page></app-skills-page>
+          <div class="page-control-right">
+            <div class="page-number-indicator">{{ currentPage + 1 }} / {{ totalPages }}</div>
+            <button class="nav-button next" (click)="flipPage('next')" [disabled]="currentPage === totalPages - 1">
+              <span>Next</span>
+              <span class="arrow-icon">›</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Page 4: Projects (right side only) -->
+      <div class="page-spread" [class.active]="currentPage === 3">
+        <div class="page-left blank">
+          <div class="page-control-left">
+            <button class="nav-button prev" (click)="flipPage('prev')" [disabled]="currentPage === 0">
+              <span class="arrow-icon">‹</span>
+              <span>Previous</span>
+            </button>
+          </div>
+        </div>
+        <div class="page-right">
+          <app-projects-page></app-projects-page>
+          <div class="page-control-right">
+            <div class="page-number-indicator">{{ currentPage + 1 }} / {{ totalPages }}</div>
+            <button class="nav-button next" (click)="flipPage('next')" [disabled]="currentPage === totalPages - 1">
+              <span>Next</span>
+              <span class="arrow-icon">›</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Page 5: Resume (right side only) -->
+      <div class="page-spread" [class.active]="currentPage === 4">
+        <div class="page-left blank">
+          <div class="page-control-left">
+            <button class="nav-button prev" (click)="flipPage('prev')" [disabled]="currentPage === 0">
+              <span class="arrow-icon">‹</span>
+              <span>Previous</span>
+            </button>
+          </div>
+        </div>
+        <div class="page-right">
+          <app-resume-page></app-resume-page>
+          <div class="page-control-right">
+            <div class="page-number-indicator">{{ currentPage + 1 }} / {{ totalPages }}</div>
+            <button class="nav-button next" (click)="flipPage('next')" [disabled]="currentPage === totalPages - 1">
+              <span>Next</span>
+              <span class="arrow-icon">›</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Page 6: Contact (right side only) -->
+      <div class="page-spread" [class.active]="currentPage === 5">
+        <div class="page-left blank">
+          <div class="page-control-left">
+            <button class="nav-button prev" (click)="flipPage('prev')" [disabled]="currentPage === 0">
+              <span class="arrow-icon">‹</span>
+              <span>Previous</span>
+            </button>
+          </div>
+        </div>
+        <div class="page-right">
+          <app-contact-page></app-contact-page>
+          <div class="page-control-right">
+            <div class="page-number-indicator">{{ currentPage + 1 }} / {{ totalPages }}</div>
+            <button class="nav-button next" (click)="flipPage('next')" [disabled]="currentPage === totalPages - 1">
+              <span>Next</span>
+              <span class="arrow-icon">›</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="book-cover-right"></div>
+  </div>
+  
+  <button class="close-button" (click)="closeBookHandler()" title="Close Book">
+    <span>🏠</span>
+    <span class="close-text">Home</span>
+  </button>
+</div>
